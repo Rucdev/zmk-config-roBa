@@ -40,12 +40,12 @@
 
         left_click {
             bindings = <&mkp MB1>;
-            key-positions = <22 23>; // J + K
+            key-positions = <18 19>; // J + K
         };
 
         right_click {
             bindings = <&mkp MB2>;
-            key-positions = <23 24>; // K + L
+            key-positions = <19 20>; // K + L
         };
     };
 
@@ -83,9 +83,9 @@
 
         FUNCTION {
             bindings = <
-&kp F1  &kp F2   &kp F3  &kp F4   &kp F5                       &kp LA(LEFT)  &trans              &trans      &kp LA(RIGHT_ARROW)  &trans
-&kp F6  &kp F7   &kp F8  &kp F12  &kp F10  &trans      &trans  &kp LEFT      &kp DOWN            &kp UP      &kp RIGHT            &trans
-&trans  &kp F11  &kp F9  &trans   &trans   &trans      &trans  &kp LG(LEFT)  &kp LG(DOWN_ARROW)  &kp LG(UP)  &kp LG(RIGHT)        &trans
+&trans  &kp F7   &kp F8  &kp F9   &kp F12                       &kp LA(LEFT)  &trans              &trans      &kp LA(RIGHT_ARROW)  &trans
+&trans  &kp F4   &kp F5  &kp F6  &kp F11  &trans      &trans  &kp LEFT      &kp DOWN            &kp UP      &kp RIGHT            &trans
+&trans  &kp F1  &kp F2  &kp F3   &kp F10   &trans      &trans  &kp LG(LEFT)  &kp LG(DOWN_ARROW)  &kp LG(UP)  &kp LG(RIGHT)        &trans
 &trans  &trans   &trans  &trans   &trans   &trans      &trans  &trans                                                             &trans
             >;
         };
