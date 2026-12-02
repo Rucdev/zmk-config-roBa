@@ -76,7 +76,7 @@
             bindings = <
 &kp Q                 &kp W         &kp E         &kp R                        &kp T                                                                   &kp Y        &kp U  &lt 4 I    &kp O    &kp P
 &kp A                 &kp S         &kp D         &kp F                        &kp G                          &kp EQUAL             &kp MINUS          &kp H        &kp J  &kp K      &kp L    &kp SEMICOLON
-&mt LEFT_SHIFT Z      &kp X         &kp C         &kp V                        &lt 5 B                        &kp LEFT_BRACKET      &kp DOUBLE_QUOTES  &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
+&mt LEFT_SHIFT Z      &kp X         &kp C         &kp V                        &lt 5 B                        &kp LEFT_BRACKET      &kp DOUBLE_QUOTES  &kp N        &kp M  &kp COMMA  &kp DOT  &mt RIGHT_SHIFT SLASH
 &mt LEFT_CONTROL ESC  &kp LEFT_WIN  &kp LEFT_ALT  &lt_to_layer_0 1 INT_HENKAN  &lt_to_layer_0 3 INT_MUHENKAN  &kp BACKSPACE         &kp ENTER          &lt 2 SPACE                             &kp DEL
             >;
         };
